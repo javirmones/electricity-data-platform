@@ -1,0 +1,7 @@
+.venv*
+.local_pg
+terraform
+tests
+dbt/target
+dbt/logs
+**/__pycache__

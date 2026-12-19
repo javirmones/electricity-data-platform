@@ -1,0 +1,8 @@
+version: 2
+models:
+  - name: daily_prices
+    columns:
+      - name: series
+        tests: [not_null]
+      - name: price_date
+        tests: [not_null]
