@@ -47,6 +47,8 @@ DAGs start paused: enable them in the UI.
 
 ## Status
 - Tested: unit tests, local end-to-end run, alert and recovery against a local
-  webhook, `terraform validate`, DAG import.
-- Not yet tested: the Docker image and the Kubernetes deployment.
+  webhook, `terraform validate`.
+- Tested on a local kind cluster: image build, `terraform apply`, successful runs
+  of both DAGs, and a stale-data alert and recovery (logged, run by hand).
+- Not tested: a real Slack or MS Teams webhook, and any cloud deployment.
 - Next: Iceberg tables, external heartbeat, dashboard.
